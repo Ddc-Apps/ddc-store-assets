@@ -1,4 +1,9 @@
 - Pop-up "Quoi de neuf ?"
-- ajout du Budget Écologique
-- nouveaux modèles : DdcAI Debrid et Debrid Flash
-- amélioration des pop-up
+- Ajout du Budget Écologique
+- Nouveaux modèles débridés : DdcAI Debrid et Debrid Flash
+- Amélioration des pop-up
+- Widget de recherche avec AISearch
+- Remplacement de Gemini 4 Argon par 4 Neon en Low
+- Utilisation de DdcAI Colibri possible sans API
+- Amélioration du Liquid Glass
+- Autres améliorations
