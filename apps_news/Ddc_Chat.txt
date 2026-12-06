@@ -1,3 +1,4 @@
-- ajout du Budget Ecologique
+- Pop-up "Quoi de neuf ?"
+- ajout du Budget Écologique
 - nouveaux modèles : DdcAI Debrid et Debrid Flash
 - amélioration des pop-up
