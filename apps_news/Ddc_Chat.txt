@@ -6,4 +6,8 @@
 - Remplacement de Gemini 4 Argon par 4 Neon en Low
 - Utilisation de DdcAI Colibri possible sans API
 - Amélioration du Liquid Glass
+- Possibilité de retirer les points dans le fond
+- Améliorations visuelles d'une conversation
+- Possibilité de voir le coût total approximatif de l'utilisation de Gemini sur le mois
+- Magnifique animation de réflexion de l'IA
 - Autres améliorations
