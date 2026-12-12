@@ -84,7 +84,7 @@
     {
       "description": "Vous en avez marre des pubs par téléphone ? Utilisez Ddc CallBlock pour ne plus être dérangé pour acheter des panneaux solaires",
       "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/ddc_callblock_logo.jpg",
-      "name": "Ddc CallBlock (bêta)",
+      "name": "Ddc CallBlock",
       "packageName": "com.ddc.callblock",
       "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_apk/Ddc_CallBlock_stable.apk",
       "version": "1.1",
