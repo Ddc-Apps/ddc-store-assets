@@ -2,47 +2,47 @@
   "apps": [
     {
       "description": "Générez des photos jusqu'à la 4K grâce à notre modèle boosté par DdcAI 5.",
-      "icon": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_logo/orson_logo.png",
+      "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/orson_logo.png",
       "name": "Orson",
       "packageName": "com.ddc.ai.image",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_apk/DdcAI_Orson_stable.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_apk/DdcAI_Orson_stable.apk",
       "version": "8.0",
       "taille": "14",
       "auteur": "Ddc Apps"
     },
     {
       "description": "Le store officiel pour télécharger toutes nos applications internes. Retrouvez également notre application sur F-Droid via le dépôt Ddc Apps.",
-      "icon": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_logo/ddc_store_logo.png",
+      "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/ddc_store_logo.png",
       "name": "Ddc Store",
       "packageName": "com.ddc.store",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_apk/Ddc_store_stable.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_apk/Ddc_store_stable.apk",
       "version": "9.7",
       "taille": "10",
       "auteur": "Ddc Apps"
     },
     {
       "description": "Avez-vous déjà eu envie de controler vos rêves ?",
-      "icon": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_logo/dreamchoice_logo.png",
+      "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/dreamchoice_logo.png",
       "name": "DreamChoice",
       "packageName": "com.ddc.dreamchoice",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_apk/Dreamchoice_stable_3.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_apk/Dreamchoice_stable_3.apk",
       "version": "1.3",
       "taille": "7",
       "auteur": "Ddc Apps"
     },
     {
       "description": "Un jeu de pendu multijoueur fun pour s'amuser entre collègues ou amis. L'application est actuellement en maintenance car le site pendu.ynn.ovh n'est plus accessible 🫤",
-      "icon": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_logo/pendu_multi_logo.png",
+      "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/pendu_multi_logo.png",
       "name": "Pendu Multi (maintenance)",
       "packageName": "com.pendu.multi",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_apk/Pendu_multi_stable_1.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_apk/Pendu_multi_stable_1.apk",
       "version": "1.0",
       "taille": "6",
       "auteur": "Ddc Apps"
     },
     {
       "description": "App conseillée pour une meilleur utilisation du Ddc Store sans root.",
-      "icon": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_logo/shizuku_logo.png",
+      "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/shizuku_logo.png",
       "name": "Shizuku",
       "packageName": "moe.shizuku.privileged.api",
       "url": "https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk",
@@ -52,51 +52,51 @@
     },
     {
       "description": "Découvrez Ddc Chat, un chatbot d'IA dernière génération boosté par DdcAI6. Donnez lui des images, PDF,... Utilisez nos modèles qui respectent votre vie privée !",
-      "icon": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_logo/ddc_chat_logo.png",
+      "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/ddc_chat_logo.png",
       "name": "Ddc Chat",
       "packageName": "com.ddc.ai.chat",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_apk/Ddc_Chat_stable.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_apk/Ddc_Chat_stable.apk",
       "version": "10.9",
       "taille": "31",
       "auteur": "Ddc Apps"
     },
     {
       "description": "Résumez les conditions d'utilisation et règles de confidentialité plus facilement que jamais en toute vie privée !",
-      "icon": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_logo/dpr_logo.png",
+      "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/dpr_logo.png",
       "name": "Ddc Privacy Resume",
       "packageName": "com.ddc.privacy.resume",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_apk/DPR_stable.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_apk/DPR_stable.apk",
       "version": "1.2",
       "taille": "7",
       "auteur": "Ddc Apps"
     },
     {
       "description": "Centralisez toutes vos recettes dans une seule application. Prends en charge une extension Marmiton pour trouver de nouvelles recettes ! Ajoutez vos recettes avec une simple photo. En cas de doute ou de problème, demandez à DdcAI de vous aider.",
-      "icon": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_logo/ddc_cook_logo.png",
+      "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/ddc_cook_logo.png",
       "name": "Ddc Cook",
       "packageName": "com.ddc.cook",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_apk/Ddc_Cook_stable.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_apk/Ddc_Cook_stable.apk",
       "version": "4.0",
       "taille": "11",
       "auteur": "Ddc Apps",
-      "wear_url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/wear_apk/Ddc_Cook_wear_stable.apk"
+      "wear_url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/wear_apk/Ddc_Cook_wear_stable.apk"
     },
     {
       "description": "Vous en avez marre des pubs par téléphone ? Utilisez Ddc CallBlock pour ne plus être dérangé pour acheter des panneaux solaires",
-      "icon": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_logo/ddc_callblock_logo.jpg",
+      "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/ddc_callblock_logo.jpg",
       "name": "Ddc CallBlock (bêta)",
       "packageName": "com.ddc.callblock",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_apk/Ddc_CallBlock_stable.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_apk/Ddc_CallBlock_stable.apk",
       "version": "1.1",
       "taille": "48",
       "auteur": "Ddc Apps"
     },
     {
       "description": "Un bot pour jouer avec vous au Yathzee! même hors connexion",
-      "icon": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_logo/didi_logo.jpg",
+      "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/didi_logo.jpg",
       "name": "Didi",
       "packageName": "com.ddc.didi",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/apps_apk/Didi_stable.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_apk/Didi_stable.apk",
       "version": "2.0",
       "taille": "7",
       "auteur": "Ddc Apps"
@@ -106,55 +106,55 @@
     {
       "name": "LiquidGlass Compose (experimental)",
       "code": "LGC3",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/code_apps/LiquidGlassCompose.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/code_apps/LiquidGlassCompose.apk",
       "description": "Applique un mod Liquid Glass sur certaines apps en Compose"
     },
     {
       "name": "LiquidGlass Vues (experimental)",
       "code": "LGV1",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/code_apps/LiquidGlassVues.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/code_apps/LiquidGlassVues.apk",
       "description": "Applique un mod Liquid Glass sur certaines apps en Vues"
     },
     {
       "name": "Pronote mod 2.0.17",
       "code": "PR17",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/code_apps/Pronote_modifie_2.0.17.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/code_apps/Pronote_modifie_2.0.17.apk",
       "description": "Version modifié de Pronote pour commencer à 13h sur son edt"
     },
     {
       "name": "Ddc Finance",
       "code": "DFBC",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/code_apps/Ddc_Finance_1.2.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/code_apps/Ddc_Finance_1.2.apk",
       "description": "Suivi en temps réel du BitCoin et porte-feuille virtuel"
     },
     {
       "name": "GPhoto Unimited Backup v5",
       "code": "GUB5",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/code_apps/GPhotosUnlimited-v5.zip",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/code_apps/GPhotosUnlimited-v5.zip",
       "description": "Spoof GPhoto app into Pixel XL (root)"
     },
     {
       "name": "Valorant BootAnimation",
       "code": "VBAR",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/code_apps/Valorant.zip",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/code_apps/Valorant.zip",
       "description": "Valorant BootAnimation for Android (root)"
     },
     {
       "name": "Sui",
       "code": "5SZ9",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/code_apps/sui-zygisk-v13.5.1-release.zip",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/code_apps/sui-zygisk-v13.5.1-release.zip",
       "description": "Module alternatif à Shizuku pour root"
     },
     {
       "name": "DockPixelLauncher",
       "code": "T89G",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/code_apps/DockPixelLauncher.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/code_apps/DockPixelLauncher.apk",
       "description": "Permet de changer la barre de recherche du dock de Pixel Launcher (testé sur Android 17)"
     },
     {
       "name": "Ddc Box",
       "code": "DB12",
-      "url": "https://raw.githubusercontent.com/Glocus26/ddc-store-assets/main/code_apps/Ddc_Box.apk",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/code_apps/Ddc_Box.apk",
       "description": "Envoi facile de fichier via lien sur sa Freebox Revolution"
     }
   ]
