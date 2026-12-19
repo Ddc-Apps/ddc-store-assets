@@ -1,13 +1,6 @@
-- Pop-up "Quoi de neuf ?"
-- Ajout du Budget Écologique
-- Nouveaux modèles débridés : DdcAI Debrid et Debrid Flash
-- Amélioration des pop-up
-- Widget de recherche avec AISearch
-- Remplacement de Gemini 4 Argon par 4 Neon en Low
-- Utilisation de DdcAI Colibri possible sans API
-- Amélioration du Liquid Glass
-- Possibilité de retirer les points dans le fond
-- Améliorations visuelles d'une conversation
-- Possibilité de voir le coût total approximatif de l'utilisation de Gemini sur le mois
-- Magnifique animation de réflexion de l'IA
-- Autres améliorations
+- Amélioration du mode Image et Vidéo
+- 🎉 Arrivée de Orson 3 🐈🐈🐈
+- Ajout de la Bibliothèque
+- génération de documents téléchargeable
+- Possibilité de changer le style de la saisie utilisateur
+- Beaucoup trop d'amélioration ✨
