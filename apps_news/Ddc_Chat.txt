@@ -1,6 +1,7 @@
-- Amélioration du mode Image et Vidéo
-- 🎉 Arrivée de Orson 3 🐈🐈🐈
-- Ajout de la Bibliothèque
-- génération de documents téléchargeable
-- Possibilité de changer le style de la saisie utilisateur
-- Beaucoup trop d'amélioration ✨
+- Arrivé de Cigale 🦗 pour créer de la musique
+- amélioration de la saisie utilisateur
+- amélioration du Liquid Glass
+- Implémentation de Lumo (by Proton), OpenRouter et Gemini Nano (pour les appareils compatiblent)
+- Améliorations pour les utilisateurs avec clé API gratuite
+- certaines fonctionnalitées n'ont pas été testée
+- Beacoup trop d'améliorations ✨✨
