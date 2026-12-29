@@ -92,6 +92,16 @@
       "auteur": "Ddc Apps"
     },
     {
+      "description": "Transforme ta ville en terrain de chasse. Chasseurs ou fugitifs, retrouvez-vous entre amis pour une chasse à l'homme GPS en temps réel : agents aux pouvoirs uniques, objets à ramasser, missions à réussir sur place et vocal d'équipe. Cache-toi. Traque-les. Dans ta vraie ville.",
+      "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/planque_logo.png",
+      "name": "Planque",
+      "packageName": "com.ddc.traque",
+      "url": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_apk/Planque_stable.apk",
+      "version": "0.23.0",
+      "taille": "25",
+      "auteur": "Ddc Apps"
+    },
+    {
       "description": "Un bot pour jouer avec vous au Yathzee! même hors connexion",
       "icon": "https://raw.githubusercontent.com/Ddc-Apps/ddc-store-assets/main/apps_logo/didi_logo.jpg",
       "name": "Didi",
